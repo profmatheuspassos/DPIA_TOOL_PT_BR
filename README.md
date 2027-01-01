@@ -2,6 +2,14 @@
 
 Aplicação web em português do Brasil para a triagem preliminar de Avaliações de Impacto sobre a Proteção de Dados (*Data Protection Impact Assessment*, DPIA). A ferramenta ajuda a identificar riscos aos direitos e às liberdades dos titulares, documentar controles e avaliar se uma DPIA é indicada no contexto do GDPR (Regulamento Geral sobre a Proteção de Dados da União Europeia).
 
+**Disponível também:** [versão em inglês](https://github.com/profmatheuspassos/DPIA_TOOL_EN).
+
+<!--
+## Captura de tela
+
+![Interface de triagem de DPIA em português](docs/screenshots/dpia-tool-pt-br.png)
+-->
+
 ## Como usar
 
 1. Em **Nova Avaliação**, preencha os dados do projeto, a finalidade, a base legal e o prazo de retenção. Informe as categorias de dados e titulares, a escala do tratamento, as transferências internacionais e os controles existentes. Você também pode partir de um dos modelos de cenário ou usar **Importar JSON** para reabrir uma avaliação exportada.
@@ -62,3 +70,7 @@ A interface usa React, TypeScript e Tailwind CSS. O Vite executa o ambiente de d
 | [`utils/riskLogic.ts`](utils/riskLogic.ts) | Pontuação, critérios, recomendações, modelos e leitura de JSON. |
 | [`utils/pdfExport.ts`](utils/pdfExport.ts) | Geração do relatório em PDF. |
 | [`types.ts`](types.ts) | Tipos do formulário, dos resultados e dos registros. |
+
+## Licença
+
+O código é disponibilizado sob a [licença MIT](LICENSE).
